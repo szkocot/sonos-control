@@ -134,3 +134,7 @@ Start a new task after updating. Sign in again only if Codex requests it.
 This repository has no runtime code, dependency installation, or build step. See [TESTING.md](TESTING.md) for structural validation and read-only checks. Live playback and grouping tests should be run only when deliberately requested by the person controlling the speakers.
 
 When contributing, keep tool names and parameters aligned with the connected server, preserve authorization rules, and describe the validation performed. The tool snapshot is a reference, not a guarantee that every account exposes every tool.
+
+## License
+
+The project's original material is licensed under the [MIT License](LICENSE). Third-party software, services and materials remain subject to their own terms.
